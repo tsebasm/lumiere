@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lumière Dental Studio | Clínica Estética Dental Premium</title>
+<meta name="description" content="Lumière Dental Studio - Clínica de estética dental premium en Bogotá. Especialistas en diseño de sonrisa, carillas de porcelana, ortodoncia invisible e implantes dentales."/>
+<meta name="keywords" content="odontologia, estetica dental, diseño de sonrisa, carillas, Bogota, implantes, ortodoncia invisible"/>
+<meta property="og:title" content="Lumière Dental Studio | Clínica Estética Dental Premium"/>
+<meta property="og:description" content="Tratamientos estéticos dentales personalizados con tecnología avanzada y resultados naturales en Bogotá, Colombia."/>
+<meta property="og:type" content="website"/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23181512'/%3E%3Ctext x='25' y='70' font-family='Georgia, serif' font-size='60' font-weight='bold' fill='%23ffdea5'%3EL%3C/text%3E%3C/svg%3E"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=EB+Garamond:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#e9c176",
+                    "outline": "#7e756f",
+                    "tertiary": "#171510",
+                    "tertiary-fixed-dim": "#ccc6bd",
+                    "surface-container": "#efeeea",
+                    "tertiary-fixed": "#e8e1d9",
+                    "on-surface-variant": "#4d4540",
+                    "error": "#ba1a1a",
+                    "on-surface": "#1b1c1a",
+                    "on-tertiary-fixed": "#1e1b16",
+                    "outline-variant": "#cfc4bd",
+                    "surface-dim": "#dbdad6",
+                    "inverse-on-surface": "#f2f0ed",
+                    "on-secondary-fixed": "#261900",
+                    "on-error-container": "#93000a",
+                    "surface-container-high": "#eae8e4",
+                    "surface": "#fbf9f5",
+                    "primary-fixed": "#e9e1dc",
+                    "on-tertiary": "#ffffff",
+                    "dental-teal": "#1A4D4E",
+                    "on-primary-fixed": "#1e1b18",
+                    "inverse-surface": "#30312e",
+                    "muted-text": "#71717A",
+                    "on-primary": "#ffffff",
+                    "surface-container-highest": "#e4e2de",
+                    "surface-variant": "#e4e2de",
+                    "surface-container-low": "#f5f3ef",
+                    "secondary": "#775a19",
+                    "on-tertiary-container": "#959088",
+                    "tertiary-container": "#2c2923",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#635d5a",
+                    "error-container": "#ffdad6",
+                    "on-error": "#ffffff",
+                    "on-background": "#1b1c1a",
+                    "secondary-fixed": "#ffdea5",
+                    "on-secondary-container": "#785a1a",
+                    "on-primary-fixed-variant": "#4b4642",
+                    "background": "#fbf9f5",
+                    "inverse-primary": "#cdc5c0",
+                    "on-primary-container": "#96908b",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "primary-container": "#2d2926",
+                    "on-tertiary-fixed-variant": "#4a4640",
+                    "surface-bright": "#fbf9f5",
+                    "primary": "#181512",
+                    "primary-fixed-dim": "#cdc5c0",
+                    "secondary-container": "#fed488"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "2xl": "1rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "container-max": "1280px",
+                    "gutter": "24px",
+                    "margin-desktop": "64px",
+                    "base": "8px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Inter"],
+                    "headline-md": ["EB Garamond"],
+                    "display-lg-mobile": ["EB Garamond"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["EB Garamond"],
+                    "body-md": ["Inter"],
+                    "headline-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .soft-elevation {
+            box-shadow: 0 10px 30px -5px rgba(24, 21, 18, 0.04);
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav bg-surface/80 transition-all duration-300">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="text-headline-sm font-headline-md tracking-tight text-primary">Lumière Dental</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-secondary transition-all" href="#tratamientos">Tratamientos</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-secondary transition-all" href="#casos-reales">Casos reales</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-secondary transition-all" href="#proceso">Proceso</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-secondary transition-all" href="#clinica">Clínica</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-secondary transition-all" href="#faq">FAQ</a>
+</div>
+<a class="bg-primary text-surface px-6 py-2.5 rounded-full font-label-caps text-label-caps hover:opacity-80 transition-all active:scale-95" href="#appointment">Solicitar valoración</a>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="pt-32 pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto overflow-hidden">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="order-2 md:order-1">
+<span class="font-label-caps text-label-caps text-secondary mb-4 block">CLÍNICA ESTÉTICA DENTAL</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6 leading-tight">Diseña la sonrisa que siempre has querido.</h1>
+<p class="text-body-lg text-on-surface-variant mb-10 max-w-lg">Tratamientos estéticos dentales personalizados con tecnología avanzada y resultados naturales.</p>
+<div class="flex flex-col sm:flex-row gap-4 mb-16">
+<a class="bg-primary text-on-primary px-8 py-4 rounded-full font-label-caps text-label-caps text-center hover:opacity-90 transition-all" href="#appointment">Solicitar valoración</a>
+<a class="border border-outline text-primary px-8 py-4 rounded-full font-label-caps text-label-caps text-center hover:bg-surface-container transition-all" href="#casos-reales">Ver casos reales</a>
+</div>
+<div class="grid grid-cols-3 gap-8">
+<div>
+<div class="text-headline-sm font-headline-md text-primary">+2.500</div>
+<div class="text-label-caps font-label-caps text-outline">pacientes atendidos</div>
+</div>
+<div>
+<div class="text-headline-sm font-headline-md text-primary">+10</div>
+<div class="text-label-caps font-label-caps text-outline">años de experiencia</div>
+</div>
+<div>
+<div class="text-headline-sm font-headline-md text-primary">100%</div>
+<div class="text-label-caps font-label-caps text-outline">tecnología digital</div>
+</div>
+</div>
+</div>
+<div class="order-1 md:order-2 relative">
+<div class="rounded-2xl overflow-hidden aspect-[3/4] bg-surface-container-high">
+<img alt="Portrait of a young woman with a bright, healthy, and perfectly aligned smile in a high-key studio setting. The lighting is soft and professional, highlighting the natural aesthetic of the dental work. The overall mood is sophisticated and evokes clinical excellence mixed with a spa-like comfort, reflecting a premium boutique experience." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLszTl6IL5w0UKLt3Hfgiywrt1uX8R1noIodq7A_bFTp8ogS2fQu_IJRRG0GqQzKKcBIAHKQP433jVGxneEVXWPk01DFtwSIygwAR9huT9DNf7ZhffhBBQ2XmgpOp1HZSa9zEa8IJRse45PMhESESimeDp64-dXU860daf9SLtAIsHf5-Us0AxpmqOKsGOk0nCwFeqP50Cbk6OvQQYYBBcCySj7P15q13DTvlroj9EyzdJivMsfHPqA-wxk"/>
+</div>
+<div class="absolute bottom-6 left-6 bg-surface/90 backdrop-blur p-4 rounded-xl soft-elevation flex items-center gap-4">
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+</div>
+<div class="text-label-caps font-label-caps text-primary">4.9/5 • 380+ reseñas en Google</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Us Section -->
+<section class="bg-surface-container-low py-section-gap">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<span class="font-label-caps text-label-caps text-secondary mb-4 block">POR QUÉ LUMIÈRE</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-16">Una experiencia dental pensada para ti.</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="bg-surface p-8 rounded-2xl soft-elevation hover:translate-y-[-4px] transition-all duration-300">
+<span class="material-symbols-outlined text-secondary-fixed-dim text-3xl mb-6">workspace_premium</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Resultados naturales</h3>
+<p class="text-on-surface-variant">Diseños armoniosos pensados para tu rostro, no plantillas.</p>
+</div>
+<div class="bg-surface p-8 rounded-2xl soft-elevation hover:translate-y-[-4px] transition-all duration-300">
+<span class="material-symbols-outlined text-secondary-fixed-dim text-3xl mb-6">person</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Atención personalizada</h3>
+<p class="text-on-surface-variant">Un equipo dedicado que acompaña todo tu proceso.</p>
+</div>
+<div class="bg-surface p-8 rounded-2xl soft-elevation hover:translate-y-[-4px] transition-all duration-300">
+<span class="material-symbols-outlined text-secondary-fixed-dim text-3xl mb-6">memory</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Tecnología avanzada</h3>
+<p class="text-on-surface-variant">Escáner intraoral, diseño digital de sonrisa y planificación 3D.</p>
+</div>
+<div class="bg-surface p-8 rounded-2xl soft-elevation hover:translate-y-[-4px] transition-all duration-300">
+<span class="material-symbols-outlined text-secondary-fixed-dim text-3xl mb-6">credit_card</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Financiación a medida</h3>
+<p class="text-on-surface-variant">Planes flexibles hasta 36 meses sin intereses.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Real Cases Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="casos-reales">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16">
+<div>
+<span class="font-label-caps text-label-caps text-secondary mb-4 block">CASOS REALES</span>
+<h2 class="font-headline-md text-headline-md text-primary">Transformaciones que hablan por sí solas.</h2>
+</div>
+<p class="text-on-surface-variant max-w-xs text-right hidden md:block">Cada sonrisa es única. Estos son algunos de los resultados de pacientes que confiaron en nuestro equipo.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="group">
+<div class="rounded-2xl overflow-hidden aspect-square mb-6 relative">
+<img alt="High-resolution before and after comparison of a dental veneer treatment. The image shows a side-by-side split revealing significantly improved tooth symmetry, brightness, and natural alignment. The lighting is crisp and medical, maintaining a professional yet inviting clinical aesthetic with soft shadows and a neutral beige background that fits the boutique dental studio branding." class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLtkrGUtv4LDiBgSS3oAKCAsWmH3AvY3vaTsZRqf6Eg9bpaC4lwmtmF5CU1f21f450V2IR7xZnBIDy3OFpnua3GpIQy9sSqmKSa37jePJtzrU3C0_gW1J0d607hCoQ7p3sC5EmmzFAYLPN-cdz3wNrKKqY_misVNqfykjKW6wM4I8g515sDXHksV5u8hAifJqK0UF2LBG3hwAIlfsxujHrM3xXkCI1F5iw6XgnWKC0eR-L747GwBWgAHsyo"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-surface/90 px-3 py-1 rounded-full text-[10px] font-bold tracking-widest text-primary uppercase">Antes</span>
+<span class="bg-primary/90 px-3 py-1 rounded-full text-[10px] font-bold tracking-widest text-surface uppercase">Después</span>
+</div>
+</div>
+<h4 class="font-label-caps text-label-caps text-secondary mb-1">CARILLAS DENTALES</h4>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Lucía M.</h3>
+<p class="text-on-surface-variant">Sonrisa simétrica y luminosa en 3 semanas.</p>
+</div>
+<div class="group">
+<div class="rounded-2xl overflow-hidden aspect-square mb-6 relative">
+<img alt="Professional orthodontic transformation comparison showcasing clear aligner results. The before image displays crowded teeth, while the after image shows a perfectly straight and harmonious bite. The image is captured in a high-key, clean clinical style that emphasizes hygiene and dental precision, aligned with the modern minimalist brand identity of Lumière Dental Studio." class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLsd2Y8xHmdF775ne-30NvWAxr36ITWcttu3RcLFoxTDSqEr3CJ6pqXBVNLsnsbZyzGeiiXPAIHymgslQIg6C9s3KLb_gkYky_ePVL5AG1Hn6PQlVRZDUtlZ_woBmFWxNkNzyMCbLFMeiF4b8zanRYrPmedJLvWzfquigDUTz9wCMLk9yIPp4jIybqs4poZVyQP08FyEN85oqnpl_mUUhfR_1kyE318GleWnOaEDtIohnUUvx2dsqIs97SU"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-surface/90 px-3 py-1 rounded-full text-[10px] font-bold tracking-widest text-primary uppercase">Antes</span>
+<span class="bg-primary/90 px-3 py-1 rounded-full text-[10px] font-bold tracking-widest text-surface uppercase">Después</span>
+</div>
+</div>
+<h4 class="font-label-caps text-label-caps text-secondary mb-1">ORTODONCIA INVISIBLE</h4>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Daniel R.</h3>
+<p class="text-on-surface-variant">Alineación completa en 9 meses.</p>
+</div>
+<div class="group">
+<div class="rounded-2xl overflow-hidden aspect-square mb-6 relative">
+<img alt="Before and after dental restoration case featuring a full smile makeover. The transition shows a restored dental structure that looks completely natural and healthy. The photography uses warm, soft lighting typical of a high-end hospitality environment, conveying trust and the 'spa-like' dental journey promised by the clinic's brand style." class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLvbYO8MiYOZkc581kkduZ8QVoVvZ_EU_d_p687J1Sade-Q76A3BInnwr4hF4FRCzfVUPSUMO2fF5QMhe5fZXdvexnrudIQWbdXBveMLPDOU9ox5olz_26m0WuCq0GZpwQM82rvAkg2vLrMI_insXzPq5xMJE7SBFQ9_CKdplU7xT7mMBmnL7u5ClQD1hkw4_68E_zBn_SD0I72AqcwBTnlr_uRG2_sFneWE26QWjhDAI8f5SjPPGqZ-C_s"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-surface/90 px-3 py-1 rounded-full text-[10px] font-bold tracking-widest text-primary uppercase">Antes</span>
+<span class="bg-primary/90 px-3 py-1 rounded-full text-[10px] font-bold tracking-widest text-surface uppercase">Después</span>
+</div>
+</div>
+<h4 class="font-label-caps text-label-caps text-secondary mb-1">DISEÑO INTEGRAL DE SONRISA</h4>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Carmen V.</h3>
+<p class="text-on-surface-variant">Rejuvenecimiento facial natural.</p>
+</div>
+</div>
+<div class="mt-16 text-center">
+<a class="bg-primary text-on-primary px-10 py-4 rounded-full font-label-caps text-label-caps inline-block hover:opacity-90 transition-all" href="#appointment">Quiero una valoración personalizada</a>
+</div>
+</section>
+<!-- Featured Treatments -->
+<section class="bg-surface-container-low py-section-gap" id="tratamientos">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<span class="font-label-caps text-label-caps text-secondary mb-4 block">TRATAMIENTOS DESTACADOS</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-16">Soluciones avanzadas para cada sonrisa.</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-surface rounded-2xl overflow-hidden soft-elevation group">
+<div class="aspect-video overflow-hidden">
+<img alt="A dentist wearing a professional white coat and mask working with a high-tech digital dental scanner. The clinic environment is modern and sterile with soft ambient lighting and clean lines. The focus is on the advanced technology and the precise, professional care provided during a digital smile design consultation, consistent with the clinic's corporate modern aesthetic." class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLvzwu10p4LGGFREpfa9Vjow8xQ_dYP6jRC3BE0QX0szOP8LFkQrG6EQsNA-sqt9xaZm5MJfTbDIfeCPinZc5U5EZdBwL12bEKGy539pA3THfVX8j1PldddwwpTdO2LMIWJaM5PJN3plM8OhGDy13N9_aieAcJxSllPKmSqIr5OwmTi_txPLudeoKB1Vt5rDBW9olx9MmqIuG-gYUM2bvHqZQHo0QxBl_abg5bA-l6unuikIMDyaEXqibl4"/>
+</div>
+<div class="p-8">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Diseño de sonrisa</h3>
+<p class="text-on-surface-variant mb-6">Planificación digital previa para visualizar tu resultado antes de empezar.</p>
+<ul class="space-y-2 mb-8">
+<li class="flex items-center gap-2 text-label-caps font-label-caps text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1">check_circle</span>
+                                    RESULTADO PREDECIBLE Y A MEDIDA
+                                </li>
+</ul>
+<a class="inline-flex items-center gap-2 font-label-caps text-label-caps text-primary group-hover:gap-4 transition-all" href="#">Más información <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface rounded-2xl overflow-hidden soft-elevation group">
+<div class="aspect-video overflow-hidden">
+<img alt="Close-up of high-quality porcelain veneers displayed on a dental cast in a minimalist setting. The lighting is bright and clean, emphasizing the translucency and natural aesthetic of the dental materials. The composition is artistic and professional, reflecting the high-end boutique quality of the clinic's aesthetic restorative care." class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLvqjEbMKXY_c7uSlRdMQeKhKGT4B-J64Ppm57LIQJ76KeaoPaD7JqkC_YIcpQeM7FLa4wsQpRTax_oZUx-Ruj0-mqbVpqp_KsFoxvUdo1XZ2ukBfjFPJ53i_JD_iGNBn5ikITqfYBfgs0_v8fhrBOaUjiNc9AJ8v9ylilZBW6Bq_iEUuHjKSNfN2fzECXWE7qGWIDHJ9jYAzQSOMLjgXtL7wCRESaIx6UlHdHVM8tOX37W6IQQnZnSmEOM"/>
+</div>
+<div class="p-8">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Carillas dentales</h3>
+<p class="text-on-surface-variant mb-6">Carillas de porcelana ultrafinas para una estética natural y duradera.</p>
+<ul class="space-y-2 mb-8">
+<li class="flex items-center gap-2 text-label-caps font-label-caps text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1">check_circle</span>
+                                    SONRISA ARMÓNICA EN 2-3 VISITAS
+                                </li>
+</ul>
+<a class="inline-flex items-center gap-2 font-label-caps text-label-caps text-primary group-hover:gap-4 transition-all" href="#">Más información <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface rounded-2xl overflow-hidden soft-elevation group">
+<div class="aspect-video overflow-hidden">
+<img alt="A single dental implant shown in a clean, brightly lit dental laboratory environment. The focus is on the precision-engineered titanium post and the natural-looking crown. The style is minimalist and clinical, using a neutral color palette with gold-tinted lighting to maintain a premium and technologically advanced look for the dental service." class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLuI1nYDS6j6pXkhVGmewok_y07bOLhUIP8WNn7Qsx4H0TK_bZeqhxqbhFyyaAVkbPBs5-7wyR5i_NYBqursIBwNVP2z8McMbzkGo5vjaa7-eS_TIM7rPMQ3S2qqakN1TeYUd3B_URlqjNIee9pBwUJQHZPftuOlLngpWfI8Ck33Jjn4FmyuDB0p8y3XSlYMExOGBclfWN9OP7qwmGna0abwto7EtnO2XkfM4BxIgOA6vLkN5Xsm2CS5kQ"/>
+</div>
+<div class="p-8">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Implantes dentales</h3>
+<p class="text-on-surface-variant mb-6">Implantes de titanio biocompatibles con coronas estéticas personalizadas.</p>
+<ul class="space-y-2 mb-8">
+<li class="flex items-center gap-2 text-label-caps font-label-caps text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1">check_circle</span>
+                                    FUNCIÓN Y ESTÉTICA DURADERAS
+                                </li>
+</ul>
+<a class="inline-flex items-center gap-2 font-label-caps text-label-caps text-primary group-hover:gap-4 transition-all" href="#">Más información <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface rounded-2xl overflow-hidden soft-elevation group">
+<div class="aspect-video overflow-hidden">
+<img alt="Close-up of a clear orthodontic aligner being held in a clean, soft-lit studio environment. The transparency of the aligner is emphasized against a neutral background. The lighting is soft and airy, creating a professional yet human-centric feel that reflects the clinic's commitment to modern technology and patient comfort." class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLtDw7Sf4HL4WttWHfTSQced6U_1BA_6xDrnMhMYaj-NNfbH2SCnJxoGTQdwD7svKhtHhE0l7wmb5x9qgdzAVqnncs42MbsJYRFcm2wBc-sxZR0oQrXAqoZBh-SaT90VAXsQYrmJROK2CZs9Z8C5wGXSNYO0xwUM5dI14rXvjpwtMjS3ZfVEZB-_qMQ5b5FNTCVnTPL7qIVpSZ5GBQy9uBhmcTbn6HQDst_f_J3Iu-Uf9BJQ3Mg9i0_mBBA"/>
+</div>
+<div class="p-8">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Ortodoncia invisible</h3>
+<p class="text-on-surface-variant mb-6">Alineadores transparentes prácticamente invisibles y removibles.</p>
+<ul class="space-y-2 mb-8">
+<li class="flex items-center gap-2 text-label-caps font-label-caps text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1">check_circle</span>
+                                    CÓMODO, DISCRETO Y EFICAZ
+                                </li>
+</ul>
+<a class="inline-flex items-center gap-2 font-label-caps text-label-caps text-primary group-hover:gap-4 transition-all" href="#">Más información <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="proceso">
+<span class="font-label-caps text-label-caps text-secondary mb-4 block">PROCESO DE ATENCIÓN</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-16">Un camino claro hacia tu nueva sonrisa.</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter relative">
+<!-- Decorative Line (Desktop only) -->
+<div class="hidden lg:block absolute top-[28px] left-0 w-full h-[1px] bg-outline-variant/30 -z-10"></div>
+<div class="relative">
+<div class="w-14 h-14 bg-surface-container rounded-full flex items-center justify-center font-headline-md text-primary mb-8 border-4 border-background">01</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Solicita tu valoración</h3>
+<p class="text-on-surface-variant">Completa el formulario y nuestro equipo te contactará en menos de 24h.</p>
+</div>
+<div class="relative">
+<div class="w-14 h-14 bg-surface-container rounded-full flex items-center justify-center font-headline-md text-primary mb-8 border-4 border-background">02</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Evaluación personalizada</h3>
+<p class="text-on-surface-variant">Diagnóstico clínico con escáner digital y análisis estético facial.</p>
+</div>
+<div class="relative">
+<div class="w-14 h-14 bg-surface-container rounded-full flex items-center justify-center font-headline-md text-primary mb-8 border-4 border-background">03</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Plan de tratamiento</h3>
+<p class="text-on-surface-variant">Te presentamos opciones claras con tiempos, fases y financiación.</p>
+</div>
+<div class="relative">
+<div class="w-14 h-14 bg-primary text-surface rounded-full flex items-center justify-center font-headline-md mb-8 border-4 border-background">04</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Transformación de tu sonrisa</h3>
+<p class="text-on-surface-variant">Iniciamos el tratamiento con acompañamiento en cada fase.</p>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="bg-surface-container-low py-section-gap">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<span class="font-label-caps text-label-caps text-secondary mb-4 block">TESTIMONIOS</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-16">Lo que dicen nuestros pacientes.</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Testimonial 1 -->
+<div class="bg-surface p-8 rounded-2xl soft-elevation flex flex-col h-full">
+<div class="flex gap-1 mb-6">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+</div>
+<p class="text-on-surface-variant italic mb-8 flex-grow">"Desde la primera visita sentí confianza. El resultado superó mis expectativas y se ve completamente natural."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-secondary-fixed text-on-secondary-fixed rounded-full flex items-center justify-center font-bold">AP</div>
+<div>
+<div class="font-bold text-primary">Andrea P.</div>
+<div class="text-[12px] text-outline">Bogotá</div>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-surface p-8 rounded-2xl soft-elevation flex flex-col h-full">
+<div class="flex gap-1 mb-6">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+</div>
+<p class="text-on-surface-variant italic mb-8 flex-grow">"Equipo profesional y muy atento. Mi tratamiento de ortodoncia invisible fue cómodo y rápido."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary-fixed text-on-primary-fixed rounded-full flex items-center justify-center font-bold">JL</div>
+<div>
+<div class="font-bold text-primary">Javier L.</div>
+<div class="text-[12px] text-outline">Medellín</div>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-surface p-8 rounded-2xl soft-elevation flex flex-col h-full">
+<div class="flex gap-1 mb-6">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">star</span>
+</div>
+<p class="text-on-surface-variant italic mb-8 flex-grow">"La planificación digital me permitió ver el resultado antes de empezar. Decisión 10/10."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-high text-primary rounded-full flex items-center justify-center font-bold">MG</div>
+<div>
+<div class="font-bold text-primary">María G.</div>
+<div class="text-[12px] text-outline">Cali</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Clinic Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="clinica">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="rounded-2xl overflow-hidden aspect-[1.45] bg-surface-container-high order-2 md:order-1">
+<img alt="Interior view of a luxury dental clinic designed with a boutique hotel aesthetic. The space features minimalist white and warm wood elements, state-of-the-art dental chairs, and soft ambient lighting. Large windows allow for natural light, creating a serene and welcoming 'spa-like' environment for patients, consistent with high-end private healthcare branding." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLvr43npF42OD7K4XgfP2Qu-0BPgMiQLnqd24AiB-DjzcanatGwQZ7ppygiAHmZAS_lR-4uBA_Fsw0bLRS14cDsBXGQa4F9vjkR78mHtoNFSv2lsE16fuY9hhsm1ddu1KYm_68b0RD5W2HHERc1VJlQniNxoCbr23MH9djRR40xICC7VCGUPcodnYr9DqpML8Sk7sQOhVh0BzJSku8Qo47W9jOOHke9sv6hlphfcH3cerWRo0YXDD8FXtQ"/>
+</div>
+<div class="order-1 md:order-2">
+<span class="font-label-caps text-label-caps text-secondary mb-4 block">SOBRE LA CLÍNICA</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-8">Más de una década diseñando sonrisas.</h2>
+<p class="text-on-surface-variant mb-8">En Lumière Dental Studio combinamos odontología de precisión con una mirada estética y humana. Cada paciente es único, y nuestro proceso está diseñado para ofrecer resultados naturales y duraderos en un entorno discreto y acogedor.</p>
+<ul class="space-y-4">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">check_circle</span>
+<span>Equipo multidisciplinar especializado en estética dental.</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">check_circle</span>
+<span>Tecnología de escáner intraoral 3D y diseño digital.</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">check_circle</span>
+<span>Protocolos clínicos certificados y materiales premium.</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1">check_circle</span>
+<span>Acompañamiento personalizado durante todo el tratamiento.</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Appointment Form Section -->
+<section class="bg-primary py-section-gap text-surface overflow-hidden relative" id="appointment">
+<!-- Decorative circle -->
+<div class="absolute top-0 right-0 w-96 h-96 bg-secondary-fixed opacity-5 rounded-full blur-3xl translate-x-1/2 -translate-y-1/2"></div>
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-16">
+<div class="lg:col-span-2">
+<span class="font-label-caps text-label-caps text-secondary-fixed-dim mb-4 block">VALORACIÓN PERSONALIZADA</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md text-surface mb-8 leading-tight">Cuéntanos sobre tu sonrisa.</h2>
+<p class="text-surface-variant/70 mb-12">Completa el formulario y un asesor especializado te contactará para agendar tu valoración. Sin compromiso.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-fixed-dim">done</span>
+<span class="text-surface-variant/90">Respuesta en menos de 24h laborables.</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-fixed-dim">done</span>
+<span class="text-surface-variant/90">Valoración con escáner digital incluido.</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-fixed-dim">done</span>
+<span class="text-surface-variant/90">Plan de tratamiento personalizado.</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-3">
+<form class="bg-surface rounded-2xl p-8 md:p-10 text-on-surface soft-elevation grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-label-caps font-label-caps text-outline mb-2">Nombre</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-secondary transition-all" placeholder="Tu nombre" type="text"/>
+</div>
+<div>
+<label class="block text-label-caps font-label-caps text-outline mb-2">Teléfono</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-secondary transition-all" placeholder="+57 300 000 0000" type="tel"/>
+</div>
+<div>
+<label class="block text-label-caps font-label-caps text-outline mb-2">Email</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-secondary transition-all" placeholder="tu-correo@email.com" type="email"/>
+</div>
+<div>
+<label class="block text-label-caps font-label-caps text-outline mb-2">Edad</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-secondary transition-all" placeholder="25" type="number"/>
+</div>
+<div class="md:col-span-2">
+<label class="block text-label-caps font-label-caps text-outline mb-2">Tratamiento de interés</label>
+<select class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-secondary transition-all">
+<option>Seleccione una opción</option>
+<option>Diseño de sonrisa</option>
+<option>Carillas dentales</option>
+<option>Implantes dentales</option>
+<option>Ortodoncia invisible</option>
+<option>Limpieza dental avanzada</option>
+</select>
+</div>
+<div class="md:col-span-2">
+<label class="block text-label-caps font-label-caps text-outline mb-2">¿Cuál es tu principal objetivo?</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-secondary transition-all" placeholder="Ej: mejorar la estética de mi sonrisa" type="text"/>
+</div>
+<div class="md:col-span-2">
+<label class="block text-label-caps font-label-caps text-outline mb-4">¿Cuándo te gustaría comenzar?</label>
+<div class="flex flex-wrap gap-4">
+<label class="flex items-center gap-2 cursor-pointer">
+<input checked="" class="text-secondary focus:ring-secondary" name="start" type="radio"/>
+<span class="text-on-surface-variant">Inmediatamente</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="text-secondary focus:ring-secondary" name="start" type="radio"/>
+<span class="text-on-surface-variant">En 1-3 meses</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="text-secondary focus:ring-secondary" name="start" type="radio"/>
+<span class="text-on-surface-variant">Más adelante</span>
+</label>
+</div>
+</div>
+<div class="md:col-span-2">
+<label class="block text-label-caps font-label-caps text-outline mb-2">Comentarios adicionales</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-secondary transition-all resize-none" placeholder="Cuéntanos más sobre tu caso (opcional)" rows="4"></textarea>
+</div>
+<div class="md:col-span-2 pt-4">
+<button class="w-full bg-primary text-surface py-5 rounded-full font-label-caps text-label-caps hover:bg-opacity-90 transition-all focus:ring-2 focus:ring-secondary-fixed ring-offset-2" type="submit">Solicitar valoración personalizada</button>
+<p class="text-center text-[10px] text-outline mt-4">Al enviar aceptas nuestra política de privacidad.</p>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="faq">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<div>
+<span class="font-label-caps text-label-caps text-secondary mb-4 block">PREGUNTAS FRECUENTES</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-8">Resolvemos tus dudas.</h2>
+<p class="text-on-surface-variant mb-8">Si no encuentras la respuesta que buscas, escríbenos y nuestro equipo te atenderá personalmente.</p>
+</div>
+<div class="lg:col-span-2 space-y-4">
+<details class="group bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<h4 class="font-bold text-primary">¿Cuánto dura el tratamiento?</h4>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant">
+                            Depende de la complejidad de cada caso. Los tratamientos estéticos con carillas pueden completarse en 2 o 3 sesiones, mientras que una ortodoncia invisible puede durar entre 6 y 18 meses.
+                        </div>
+</details>
+<details class="group bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<h4 class="font-bold text-primary">¿Hay opciones de financiación?</h4>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant">
+                            Sí, ofrecemos planes de financiación hasta 36 meses sin intereses y opciones flexibles que se adaptan a tu presupuesto mensual.
+                        </div>
+</details>
+<details class="group bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<h4 class="font-bold text-primary">¿La valoración tiene coste?</h4>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant">
+                            La valoración inicial es sin coste y sin compromiso para el paciente. Incluye el examen clínico y el escaneado digital.
+                        </div>
+</details>
+<details class="group bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<h4 class="font-bold text-primary">¿Cuánto tardan los resultados?</h4>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant">
+                            En tratamientos de diseño de sonrisa, puedes ver los resultados proyectados digitalmente en la primera visita. Los resultados reales dependerán del tipo de tratamiento seleccionado.
+                        </div>
+</details>
+<details class="group bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<h4 class="font-bold text-primary">¿Es doloroso?</h4>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant">
+                            Utilizamos las técnicas más avanzadas de sedación consciente y anestesia local para asegurar que no sientas ninguna molestia durante tus procedimientos.
+                        </div>
+</details>
+<details class="group bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<h4 class="font-bold text-primary">¿Los resultados son naturales?</h4>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant">
+                            Absolutamente. Nuestra filosofía se basa en la "odontología biomimética", que busca replicar la estética y funcionalidad de los dientes naturales.
+                        </div>
+</details>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="bg-surface-container-low rounded-3xl p-12 md:p-24 text-center soft-elevation">
+<span class="font-label-caps text-label-caps text-secondary mb-6 block">EL PRIMER PASO</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-8 max-w-3xl mx-auto">Da el primer paso hacia tu nueva sonrisa.</h2>
+<p class="text-body-lg text-on-surface-variant mb-12 max-w-xl mx-auto">Agenda tu valoración personalizada y descubre qué tratamiento se adapta mejor a ti, sin compromiso.</p>
+<a class="bg-primary text-surface px-10 py-5 rounded-full font-label-caps text-label-caps inline-block hover:bg-opacity-90 transition-all" href="#appointment">Agendar valoración</a>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto border-t border-surface-container">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter items-stretch">
+<div>
+<span class="font-label-caps text-label-caps text-secondary mb-4 block">CONTACTO</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-12">Visítanos en Bogotá.</h2>
+<div class="space-y-8">
+<div class="flex items-start gap-6 group">
+<div class="w-12 h-12 bg-surface-container rounded-xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-surface transition-all">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<h4 class="font-bold text-primary mb-1">Teléfono</h4>
+<p class="text-on-surface-variant">+57 15 600 3000</p>
+</div>
+</div>
+<div class="flex items-start gap-6 group">
+<div class="w-12 h-12 bg-surface-container rounded-xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-surface transition-all">
+<span class="material-symbols-outlined">chat</span>
+</div>
+<div>
+<h4 class="font-bold text-primary mb-1">WhatsApp</h4>
+<p class="text-on-surface-variant">+57 310 555 1234 • Respuesta rápida</p>
+</div>
+</div>
+<div class="flex items-start gap-6 group">
+<div class="w-12 h-12 bg-surface-container rounded-xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-surface transition-all">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h4 class="font-bold text-primary mb-1">Dirección</h4>
+<p class="text-on-surface-variant">Cra. 11 #93-46, Chapinero, Bogotá, Colombia</p>
+</div>
+</div>
+<div class="flex items-start gap-6 group">
+<div class="w-12 h-12 bg-surface-container rounded-xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-surface transition-all">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div>
+<h4 class="font-bold text-primary mb-1">Horarios</h4>
+<p class="text-on-surface-variant">Lunes a sábado: 8:00 AM – 7:00 PM</p>
+</div>
+</div>
+</div>
+<div class="mt-12 flex gap-4">
+<a class="text-on-surface-variant hover:text-secondary transition-all" href="#">@lumiere.dental.co</a>
+<span class="text-outline-variant">|</span>
+<a class="text-on-surface-variant hover:text-secondary transition-all" href="#">Lumière Dental</a>
+</div>
+</div>
+<div class="rounded-3xl overflow-hidden min-h-[400px] soft-elevation bg-surface-container">
+<!-- Map Placeholder -->
+<div class="w-full h-full relative" data-location="Bogota, Colombia" style="">
+<div class="absolute inset-0 bg-[#e5e3df] flex items-center justify-center">
+<div class="text-center p-8">
+<span class="material-symbols-outlined text-primary text-6xl mb-4">map</span>
+<p class="text-primary font-bold">Mapa interactivo de Bogotá</p>
+<p class="text-outline text-sm">Cra. 11 #93-46, Chicó</p>
+</div>
+</div>
+<img alt="Location map of Lumière Dental Studio in Bogota, Colombia. The map uses a minimalist, grayscale style that fits the corporate modern aesthetic of the clinic. A single dark marker indicates the precise location of the clinic in the upscale Chicó neighborhood, surrounded by clean map labels and soft tones." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEKd7j2oGhUKuvLd22bRoNn3lh3y2hp1ONpV7COLPd6QLIrO3_9xWtSUYQ0i9XmLkPt2hREYnai7HCCz1NM3AzQ1kAFdydoL_3uNz_iQszeDKe8eA9Wn9ZzQI_UB6NTwu2KP33UhDVFu6i0IqZtRvO-Pd1RYuGxesMY4LJYIYAOxHU6SqEXbk39aMhVhDC-JD1o-roYBSk0z98Q6obTKjph9cGYFSJvekwoaf1xIVUfqdXMJlqETGWUr3EYeHYmTVIcyRmyQ_mM7I"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-surface w-full pt-section-gap pb-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto mb-16">
+<div class="col-span-1 md:col-span-1">
+<div class="text-headline-md font-headline-md text-surface-container-lowest mb-6">Lumière</div>
+<p class="text-surface-variant/70 mb-6 max-w-xs">Clínica odontológica estética especializada en diseño de sonrisa y tratamientos de alta gama en Colombia.</p>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-secondary-fixed-dim mb-6">Clínica</h4>
+<ul class="space-y-4">
+<li><a class="text-surface-variant/70 hover:text-secondary-fixed transition-colors" href="#tratamientos">Tratamientos</a></li>
+<li><a class="text-surface-variant/70 hover:text-secondary-fixed transition-colors" href="#casos-reales">Casos reales</a></li>
+<li><a class="text-surface-variant/70 hover:text-secondary-fixed transition-colors" href="#proceso">Proceso</a></li>
+<li><a class="text-surface-variant/70 hover:text-secondary-fixed transition-colors" href="#faq">Preguntas frecuentes</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-secondary-fixed-dim mb-6">Legal</h4>
+<ul class="space-y-4">
+<li><a class="text-surface-variant/70 hover:text-secondary-fixed transition-colors" href="#">Aviso legal</a></li>
+<li><a class="text-surface-variant/70 hover:text-secondary-fixed transition-colors" href="#">Política de privacidad</a></li>
+<li><a class="text-surface-variant/70 hover:text-secondary-fixed transition-colors" href="#">Política de cookies</a></li>
+<li><a class="text-surface-variant/70 hover:text-secondary-fixed transition-colors" href="#">Habeas Data</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-secondary-fixed-dim mb-6">Registro</h4>
+<p class="text-surface-variant/70 text-sm">Habilitada por la Secretaria Distrital de Salud de Bogotá.</p>
+<p class="text-surface-variant/70 text-sm mt-2">NIT 900.123.456-7</p>
+</div>
+</div>
+<div class="border-t border-surface-variant/10 pt-8 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-surface-variant/70 text-[12px]">© 2024 Lumière Dental Studio. Todos los derechos reservados.</p>
+<div class="flex gap-4">
+<a class="p-2 bg-surface-variant/10 rounded-full hover:bg-secondary-fixed/20 transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.058-1.69-.072-4.949-.072zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+<a class="p-2 bg-surface-variant/10 rounded-full hover:bg-secondary-fixed/20 transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"></path></svg>
+</a>
+</div>
+</div>
+</footer>
+<!-- WhatsApp Floating Button -->
+<a class="fixed bottom-6 right-6 bg-[#25D366] text-white p-4 rounded-full shadow-2xl z-50 hover:scale-110 active:scale-95 transition-all flex items-center gap-2" href="https://wa.me/573105551234">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg>
+<span class="hidden md:inline font-bold">WhatsApp</span>
+</a>
+<script>
+        // Navigation scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-surface/95', 'soft-elevation', 'py-3');
+                nav.classList.remove('bg-surface/80', 'py-4');
+            } else {
+                nav.classList.remove('bg-surface/95', 'soft-elevation', 'py-3');
+                nav.classList.add('bg-surface/80', 'py-4');
+            }
+        });
+
+        // Simple smooth scrolling for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Form submission micro-interaction
+        const form = document.querySelector('form');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = form.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = 'Enviando...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                btn.innerText = '¡Enviado!';
+                btn.classList.replace('bg-primary', 'bg-dental-teal');
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.classList.replace('bg-dental-teal', 'bg-primary');
+                    btn.disabled = false;
+                    form.reset();
+                }, 3000);
+            }, 1500);
+        });
+    </script>
+</body></html>
